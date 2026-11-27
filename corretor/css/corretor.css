@@ -16,14 +16,25 @@ button{font:inherit}
 .hero-split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:48px;align-items:center;margin-top:42px;text-align:left}
 .hero .stage{width:auto;max-width:none;margin:0;padding-bottom:8px}
 .hero .plat{width:100%;border-radius:22px;box-shadow:0 30px 70px -36px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.12)}
-.hero .plat .bar,.hero .plat .side,.hero .kpis,.hero .fc{display:none}
-.hero .plat .app{grid-template-columns:1fr;min-height:0}
+.hero .plat .kpis,.hero .fc{display:none}
+.hero .plat .app{grid-template-columns:56px minmax(0,1fr);min-height:0}
+.hero .plat .side{display:flex;align-items:center;width:56px;padding:14px 0 12px}
+.hero .plat .side img{width:22px;height:22px;object-fit:cover;object-position:left center}
+.hero .plat .side nav{width:100%;margin-top:18px;align-items:center}
+.hero .plat .side nav a{justify-content:center;gap:0;width:36px;height:36px;padding:0;font-size:0;line-height:0}
+.hero .plat .side nav a svg{width:16px;height:16px}
+.hero .plat .side .me{justify-content:center;gap:0;width:100%;padding:10px 0 2px}
+.hero .plat .side .me div{display:none}
 .hero .plat .main{background:#fff;padding:18px 16px 14px}
 .hero .plat .hd{margin:0}
 .hero .plat .hd em,.hero .plat .hd>span{display:none}
 .hero .plat .hd b{font-size:15px;letter-spacing:-.02em}
 .hero .sim-note{margin:8px 0 0;padding:0;background:transparent;color:#9CA3AF;font-size:10px;line-height:1.4}
-.hero-badge{position:absolute;left:22px;bottom:-6px;z-index:3;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 6px;border-radius:999px;background:#0E8B7A;color:#fff;font-size:13px;font-weight:700;box-shadow:0 14px 28px -14px rgba(14,139,122,.9)}
+.hero .plat .simtable{min-width:0}
+.hero .plat .simtable th,.hero .plat .simtable td{padding:6px 3px;font-size:10px}
+.hero .plat .simtable tbody th{width:92px}
+.hero .plat .simtable thead img{height:14px;max-width:56px}
+.hero-badge{position:absolute;left:74px;bottom:-6px;z-index:3;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 6px;border-radius:999px;background:#0E8B7A;color:#fff;font-size:13px;font-weight:700;box-shadow:0 14px 28px -14px rgba(14,139,122,.9)}
 .hero-badge i{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center}
 .hero-badge svg{width:13px;height:13px}
 .hero-side{display:flex;flex-direction:column;align-items:flex-start;min-width:0}

@@ -222,7 +222,7 @@ tailwind.config = { theme: { extend: {
 </script>
 <link href="css/buttons.css" rel="stylesheet"/>
 <link href="css/corban.css" rel="stylesheet"/>
-<link href="css/corretor.css?v=21" rel="stylesheet"/>
+<link href="css/corretor.css?v=23" rel="stylesheet"/>
 </head>
 <body class="bg-white text-ink-900 font-sans">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1215,7 +1215,7 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
       const cell=plat.querySelector('.simtable thead [data-bank="'+name+'"]');
       go(cell,.5,.6);hotBank(name);await wait(620);
     }
-    if(shown(navOps)){
+    if(shown(kpis[0])&&shown(navOps)){
       hotNav(navOps);go(navOps,.78,.5);await wait(680);
       await click();
       hotNav(null);hotBank('');show('ops');
