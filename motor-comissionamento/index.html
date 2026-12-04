@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motor de Comissionamento · Protótipo · Hubfi</title>
+  <link rel="icon" href="../dashboards/images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/hf.css">
+  <link rel="stylesheet" href="css/mc.css">
+</head>
+<body class="mc">
+  <header class="mc-top" id="top" aria-label="Fluxos do protótipo"></header>
+
+  <div class="mc-shell">
+    <aside class="hf-app-nav hf-app-nav--fit" aria-label="Menu da plataforma">
+      <nav class="hf-app-nav__panel">
+        <div class="hf-app-nav__brand">
+          <div class="hf-app-nav__logo">
+            <img src="../assets/logos/h-color-light.svg" width="109" height="27" alt="hubfi">
+          </div>
+          <div class="hf-app-nav__ctx">
+            <span class="hf-app-nav__ctx-ico"><img src="../assets/icons/nav-company.svg" width="20" height="20" alt=""></span>
+            <span class="hf-app-nav__ctx-text"><small>Contexto da Empresa</small><strong>Todas as empresas</strong></span>
+            <img src="../assets/icons/nav-swap.svg" width="16" height="16" alt="">
+          </div>
+        </div>
+        <div class="hf-app-nav__scroll">
+          <div class="hf-app-nav__group">
+            <p class="hf-app-nav__group-label">Rotina</p>
+            <div class="hf-app-nav__list">
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-plus.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Nova Operação</span></a>
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-dashboard.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Dashboard</span></a>
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-ops.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Operações</span></a>
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-panel.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Painel de Produtos</span></a>
+            </div>
+          </div>
+          <div class="hf-app-nav__group">
+            <p class="hf-app-nav__group-label">Gestão</p>
+            <div class="hf-app-nav__list">
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-clients.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Clientes</span></a>
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-users.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Usuários</span><span class="hf-app-nav__more"><img src="../assets/icons/nav-chevron.svg" width="18" height="18" alt=""></span></a>
+            </div>
+          </div>
+          <div class="hf-app-nav__group">
+            <p class="hf-app-nav__group-label">Administração Interna</p>
+            <div class="hf-app-nav__list">
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-grid.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Backoffice</span><span class="hf-app-nav__more"><img src="../assets/icons/nav-chevron.svg" width="18" height="18" alt=""></span></a>
+              <div class="hf-app-nav__branch">
+                <a class="hf-app-nav__item is-active" href="#" aria-current="page" data-act="noop"><img src="../assets/icons/nav-products.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Gestão de Produtos</span><span class="hf-app-nav__more is-open"><img src="../assets/icons/nav-chevron.svg" width="18" height="18" alt=""></span></a>
+                <div class="hf-app-nav__sublist">
+                  <a class="hf-app-nav__sub is-active" href="#" data-act="noop">Gestão de Produtos</a>
+                  <a class="hf-app-nav__sub" href="#" data-act="nav-out">Motivos de Perda</a>
+                </div>
+              </div>
+              <a class="hf-app-nav__item" href="#" data-act="nav-out"><img src="../assets/icons/nav-building.svg" width="18" height="18" alt=""><span class="hf-app-nav__label">Empresas</span></a>
+            </div>
+          </div>
+          <div class="hf-app-nav__promo-wrap"><div class="hf-app-nav__promo"><p>Portal do<br>Personal Finance</p></div></div>
+        </div>
+        <div class="hf-app-nav__foot">
+          <div class="hf-app-nav__user">
+            <span class="hf-app-nav__avatar"><span>LA</span></span>
+            <span class="hf-app-nav__who"><strong>Lucas Augusto</strong><span>lucasaugusto@hubfi.com.br</span></span>
+            <img src="../assets/icons/nav-user-swap.svg" width="16" height="16" alt="">
+          </div>
+        </div>
+      </nav>
+    </aside>
+
+    <main class="mc-main">
+      <div class="mc-pagehead">
+        <span class="mc-collapse" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg>
+        </span>
+        <span class="mc-pagehead__div"></span>
+        <span>Gestão de Produtos</span>
+      </div>
+      <div class="mc-title">
+        <h1>Gestão de Produtos</h1>
+        <p>Controle mesas, produtos, parceiros e instituições. Para isso basta abrir os itens para visualizar os detalhes.</p>
+      </div>
+      <div class="mc-work">
+        <aside class="mc-tree" id="tree" aria-label="Mesas de operações"></aside>
+        <section class="mc-panel" id="panel" aria-live="polite"></section>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal"></div>
+  <div id="toast"></div>
+
+  <script src="js/mc.js"></script>
+</body>
+</html>
